@@ -4,5 +4,5 @@ origin: https://github.com/okcaptain/TV
 
 [v2.3.7](https://github.com/sumtie/ok/tree/a0ee2191127f807fd57dfb193312e54e651f6a5c)，分支：a0ee2191127f807fd57dfb193312e54e651f6a5c
 
-[v2.4.4](https://github.com/sumtie/ok/tree/1bbdafd505264dd214564d7490672322a638e77a)，分支：1bbdafd505264dd214564d7490672322a638e77a
+[v2.4.4](https://github.com/sumtie/ok/tree/1bbdafd505264dd214564d7490672322a638e77a)，Jul 22, 2024，分支：1bbdafd505264dd214564d7490672322a638e77a
 
