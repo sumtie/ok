@@ -6,3 +6,4 @@ origin: https://github.com/okcaptain/TV
 
 [v2.4.4](https://github.com/sumtie/ok/tree/1bbdafd505264dd214564d7490672322a638e77a)，Jul 22, 2024，分支：1bbdafd505264dd214564d7490672322a638e77a
 
+[v2.4.5](https://github.com/sumtie/ok/tree/277a9f3affc7c4fa680d7c15635162c8e0bd83f8)，加入了 media3ext解码，Jul 31, 2024，分支：277a9f3affc7c4fa680d7c15635162c8e0bd83f8
