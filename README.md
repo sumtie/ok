@@ -2,7 +2,11 @@ origin: https://github.com/okcaptain/TV
 
 代码缺失，无法正常打包的版本：v2.3.9、v2.4.7、v2.5.0、v2.5.3
 
+[v2.3.1](https://github.com/sumtie/ok/tree/0705d25f024ac318540f658a2977b7386df9f5bb)，Mar 17, 2024，分支: 0705d25f024ac318540f658a2977b7386df9f5bb
+
 [v2.3.2](https://github.com/sumtie/ok/tree/bc009d31920153e7b23e50600201020a4bc92ed0)，Mar 31, 2024，分支: bc009d31920153e7b23e50600201020a4bc92ed0
+
+[v2.3.3](https://github.com/sumtie/ok/tree/7cec976ea64f66df4a570ade59b14e16767ef592)，Apr 14, 2024，分支: 7cec976ea64f66df4a570ade59b14e16767ef592
 
 [v2.3.4](https://github.com/sumtie/ok/tree/3e2a77bdbd8dd4a7a776bd3dbea52884b5473216)，May 17, 2024，分支: 3e2a77bdbd8dd4a7a776bd3dbea52884b5473216
 
